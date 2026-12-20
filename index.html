@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Takas</title>
+<meta name="claude:search" content="Working prototype of Takas, a North Cyprus marketplace for second-hand and new items and local services, styled like Back Market with a sky blue hero. Sign up for a 30-day Pro trial, search and filter listings by hub and price, post and edit listings with photos, chat in the app, make offers, save favourites and searches, read seller reviews, compare prices, and manage everything from a dashboard. Similar to OLX or Facebook Marketplace.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700&family=Barlow+Condensed:ital,wght@1,800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700&family=Barlow+Condensed:ital,wght@1,800&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-s" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+<symbol id="i-u" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></symbol>
+<symbol id="i-m" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></symbol>
+<symbol id="i-sh" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></symbol>
+<symbol id="i-t" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/></symbol>
+<symbol id="i-sp" viewBox="0 0 24 24"><path d="M9 4l1.8 4.7L15.5 10.5l-4.7 1.8L9 17l-1.8-4.7L2.5 10.5l4.7-1.8zM18 3v4M16 5h4M18 14v5M15.5 16.5h5"/></symbol>
+<symbol id="i-sw" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0113-4l3 3M20 4v4h-4M20 15a8 8 0 01-13 4l-3-3M4 20v-4h4"/></symbol>
+<symbol id="i-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+<symbol id="i-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-p" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-h" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.8-8 11-8 11z"/></symbol>
+</defs></svg>
+<div class="ann"><button class="p" data-act="ann" data-d="-1" aria-label="Previous"><svg><use href="#i-l"/></svg></button><span id="ann"></span><button class="n" data-act="ann" data-d="1" aria-label="Next"><svg><use href="#i-r"/></svg></button></div>
+<div class="ut"><div class="w"><a href="#page-promise"><svg><use href="#i-sh"/></svg>The Takas promise</a><a href="#page-safety">Safety tips</a><a href="#page-journal">Journal</a><a href="#page-compare">Compare prices</a><a class="r" href="#home" data-act="lang">🌐 English (EN)</a></div></div>
+<header>
+ <div class="w"><div class="hd">
+  <a class="logo" href="#home"><i>t</i>takas</a>
+  <form class="sb" id="sf" role="search" autocomplete="off"><svg><use href="#i-s"/></svg><input id="q" type="search" placeholder="Search for iPhone" aria-label="Search" autocomplete="off"><div class="sug" id="sug" hidden></div></form>
+  <div class="hl">
+   <label class="hub"><svg style="width:18px;height:18px"><use href="#i-p"/></svg><select id="hub" aria-label="Location hub"><option value="">All North Cyprus</option><option>Lefke / Gemikonağı</option><option>Nicosia (Lefkoşa)</option><option>Kyrenia (Girne)</option><option>Famagusta (Mağusa)</option></select></label>
+   <a href="#page-help">Need help?</a><a href="#sell">Sell</a>
+   <a class="ico" href="#saved" aria-label="Saved" style="display:grid"><svg><use href="#i-h"/></svg></a>
+   <a class="ico" id="uacc" href="#account" aria-label="Account" style="display:grid"><svg><use href="#i-u"/></svg></a>
+   <a class="ico" href="#messages" aria-label="Messages" style="display:grid"><svg><use href="#i-m"/></svg><i class="bg" hidden>0</i></a>
+  </div>
+ </div></div>
+ <nav class="cn" aria-label="Categories"><div class="w">
+  <a class="gd" data-go="results" data-deal="1"><svg><use href="#i-sp"/></svg>Good deals</a><a data-go="results" data-st="1"><svg><use href="#i-t"/></svg>Student deals</a>
+  <a data-go="results" data-tab="item" data-cat="Electronics" data-sub="Smartphones">Smartphones</a><a data-go="results" data-tab="item" data-cat="Electronics" data-sub="Laptops">Laptops</a><a data-go="results" data-tab="item" data-cat="Electronics" data-sub="Accessories">Accessories</a><a data-go="results" data-tab="item" data-cat="Furniture">Furniture</a><a data-go="results" data-tab="item" data-cat="Textbooks">Textbooks</a><a data-go="results" data-tab="item" data-cat="Fashion">Fashion</a><button data-act="allcats">More</button>
+  <a href="#sell"><svg><use href="#i-sw"/></svg>Sell</a><a data-go="results" data-tab="service" data-cat=""><svg><use href="#i-sh"/></svg>Services</a>
+ </div></nav>
+</header>
+<main id="app"></main>
+<footer><div class="w"><div class="c">
+ <div><b>About</b><a href="#page-about">About Takas</a><a href="#page-journal">Journal</a><a href="#page-press">Press</a></div>
+ <div><b>Help</b><a href="#page-help">Contact us</a><a href="#page-help">Help centre</a><a href="#page-safety">Safety tips</a></div>
+ <div><b>Selling</b><a href="#sell">Start selling</a><a href="#pro">Pro plan</a><a href="#page-students">Student sellers</a></div>
+ <div><b>Resources</b><a data-go="results" data-deal="1">Gift ideas</a><a href="#page-reviews">All reviews</a><a href="#page-compare">Compare prices</a></div>
+ <div><b>Legal</b><a href="#page-terms">Terms of use</a><a href="#page-privacy">Privacy</a><a href="#page-report">Report a listing</a></div>
+</div><p style="color:var(--mute);margin-top:20px">© 2026 Takas. Meet in public places. Payments are made between buyer and seller, not in the app.</p></div></footer>
+<nav class="bt" aria-label="Main"><a data-n="home" href="#home"><svg><use href="#i-sh"/></svg>Home</a><a data-n="results" data-go="results" data-tab="all" data-cat=""><svg><use href="#i-s"/></svg>Browse</a><a data-n="sell" href="#sell"><svg><use href="#i-sw"/></svg>Sell</a><a data-n="messages" href="#messages"><svg><use href="#i-m"/></svg>Inbox<i class="bg" hidden>0</i></a><a data-n="dashboard" href="#dashboard"><svg><use href="#i-u"/></svg>Profile</a></nav>
+<div class="mo" id="mo"><div class="mc" id="mc" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status"></div>
+<script src="app.js" charset="utf-8"></script>
+
+</body>
+</html>
